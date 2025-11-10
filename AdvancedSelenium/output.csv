@@ -1,0 +1,3 @@
+id,name,address.city,address.state,skills
+1,Tushar,Pune,Maharashtra,"[Java, React]"
+2,Joseph,Mumbai,Maharashtra,"[Python, AWS]"

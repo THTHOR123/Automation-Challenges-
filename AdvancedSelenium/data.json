@@ -1,0 +1,13 @@
+[ {
+  "id" : "1",
+  "name" : "Tushar",
+  "address.city" : "Pune",
+  "address.state" : "Maharashtra",
+  "skills" : "[Java, React]"
+}, {
+  "id" : "2",
+  "name" : "Joseph",
+  "address.city" : "Mumbai",
+  "address.state" : "Maharashtra",
+  "skills" : "[Python, AWS]"
+} ]

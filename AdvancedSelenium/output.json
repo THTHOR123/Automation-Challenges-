@@ -1,0 +1,13 @@
+[ {
+  "TC_ID" : "TS001",
+  "Testcase_Name" : "Add address in ShopperStack",
+  "Name" : "Tushar Jadhav",
+  "House No" : 334.0,
+  "Street" : "BTM Layout",
+  "Landmark" : "Jspiders BTM Branch",
+  "Country" : "India",
+  "State" : "Karnataka",
+  "City" : "Bengaluru",
+  "Pincode" : 568899.0,
+  "Phone No" : 7.788664455E9
+} ]
